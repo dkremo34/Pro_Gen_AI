@@ -29,10 +29,16 @@ Pro_Gen_AI/
 
 1. **Install Dependencies**
    ```bash
+   pip install uv
+   uv venv
+   source .venv/Scripts/activate
+   ```
+2. 
+   ```bash
    pip install -r requirments.txt
    ```
 
-2. **Key Packages Installed**
+3. **Key Packages Installed**
    - langchain & langchain-core
    - langchain-community
    - langchain-openai
@@ -45,7 +51,7 @@ Pro_Gen_AI/
    - faiss-cpu
    - tiktoken
 
-3. **Environment Variables**
+4. **Environment Variables**
    Create a `.env` file in the project root with:
    ```
    OPENAI_API_KEY=your_api_key_here
